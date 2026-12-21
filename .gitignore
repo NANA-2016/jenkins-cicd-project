@@ -1,0 +1,29 @@
+# Maven build artifacts
+target/
+
+# Java compiled files
+*.class
+
+# Log files
+*.log
+
+# IDE configuration
+.idea/
+.vscode/
+*.iml
+
+# Sensitive information
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials.xml
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Keep screenshots private until reviewed
+screenshots/
