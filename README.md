@@ -33,9 +33,17 @@ using Jenkins, Java, Maven, Git and GitHub.
 4. Package
 5. Deploy
 
+
 ## Project Status
 
-Currently under development.
+- Java calculator application implemented.
+- All five JUnit tests passing.
+- Maven build and JAR packaging verified.
+- Jenkins declarative CI/CD pipeline implemented.
+- Artifact archiving and fingerprinting verified.
+- Simulated application deployment successful.
+- SCM polling configured for automatic build triggering.
+- Automatic pipeline triggering verification in progress.
 
 ## Author
 
