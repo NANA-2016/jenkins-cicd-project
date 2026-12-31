@@ -1,5 +1,6 @@
-# Maven build artifacts
+# Maven build and deployment artifacts
 target/
+deployment/
 
 # Java compiled files
 *.class
