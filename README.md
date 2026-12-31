@@ -227,7 +227,19 @@ The project applies the following practices:
 - Prevention of concurrent pipeline executions.
 - Avoidance of hardcoded credentials in the Jenkinsfile.
 
-The current GitHub checkout uses public repository access. Authenticated Jenkins credential management is a planned enhancement.
+GitHub SCM checkout is configured to use a fine-grained personal access token stored securely in Jenkins Credentials Manager.
+
+The credential management implementation includes:
+
+- Repository-specific token configuration.
+- Read-only Contents and Metadata permissions.
+- Time-limited token expiration.
+- Secure credential storage in Jenkins.
+- Credential references instead of hardcoded secrets.
+- Git credential handling through GIT_ASKPASS.
+- Successful pipeline execution with the configured credential.
+
+The repository remains public. Jenkins credential integration was verified through console output and successful pipeline execution.
 
 ## Troubleshooting and Lessons Learned
 
@@ -255,12 +267,12 @@ These activities strengthened practical understanding of Jenkins administration,
 - [x] Simulated application deployment successful
 - [x] Automatic SCM build triggering verified
 - [x] Repository housekeeping completed
-- [ ] Authenticated credential management demonstration
+- [x] Jenkins credential management integration verified
 - [ ] Portfolio evidence publication
 
 ## Future Improvements
 
-- Implement secure Jenkins credential integration.
+- Implement automated credential rotation and expiration monitoring.
 - Introduce GitHub webhook-based build triggering.
 - Containerize the application using Docker.
 - Integrate static code analysis.
